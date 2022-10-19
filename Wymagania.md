@@ -1,0 +1,4 @@
+**funkcjonalne**
+
+  
+**niefunkcjonalne**
