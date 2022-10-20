@@ -26,3 +26,8 @@ git
 docker
 docker-compose
 ```
+
+## Funkcjonalne
+1. Użytkownik powinien mieć możliwość wprowadzenia do systemu tekstu reprezentującego post internetowy i wyświetlić tekstowo-wizualną reprezentację odpowiedzi wygenerowanej przez system, czyli analizy sentymentu wykonanej na poście.
+2. Użytkownik powininen móc wyświetlić listę wszystkich dotychczas wprowadzonych postów wraz z analizami wygenerowanymi przez system dla każdego z nich.
+3. System wygeneruje analizę sentymentu dla postu wprowadzonego przez użytkownika.
