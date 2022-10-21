@@ -1,1 +1,1 @@
-Welcome to the posts-analyser wiki!
+Celem projektu `posts-analyser` jest stworzenie rozwiązania umożliwiającego analizę sentymentu wpisów na portalu (zasymulowanym poprzez mock tablicy aktualności). Projekt realizowany będzie przy zastosowaniu kilku mikroserwisów odpowiedzialnych za konkretne elementy co ułatwi skalowanie rozwiązania.
